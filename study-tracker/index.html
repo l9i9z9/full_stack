@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учебный план</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="header">
+    <p class="eyebrow">МОЙ ТРЕКЕР УЧЁБЫ</p>
+    <h1>Учебный план</h1>
+  </header>
+
+  <section class="panel" aria-labelledby="add-heading">
+    <h2 id="add-heading">Новое задание</h2>
+
+    <form id="task-form" class="task-form">
+      <div class="field field-wide">
+        <label for="task-title">Что нужно сделать?</label>
+        <input id="task-title" type="text"
+               placeholder="Например, изучить массивы"
+               maxlength="150" required>
+      </div>
+
+      <div class="field">
+        <label for="task-subject">Предмет</label>
+        <input id="task-subject" type="text"
+               placeholder="JavaScript" maxlength="60">
+      </div>
+
+      <div class="field">
+        <label for="task-deadline">Срок выполнения</label>
+        <input id="task-deadline" type="date">
+      </div>
+
+      <button type="submit" class="primary-button field-wide">
+        + Добавить задание
+      </button>
+    </form>
+  </section>
+
+  <section class="tasks-section" aria-labelledby="list-heading">
+    <div class="section-heading">
+      <h2 id="list-heading">Мои задания</h2>
+      <p id="task-stats" class="stats" aria-live="polite"></p>
+    </div>
+
+    <div class="toolbar">
+      <div class="field">
+        <label for="task-filter">Показать</label>
+        <select id="task-filter">
+          <option value="all">Все задания</option>
+          <option value="active">Активные</option>
+          <option value="completed">Выполненные</option>
+        </select>
+      </div>
+
+      <button id="load-examples" type="button" class="secondary-button">
+        Загрузить примеры
+      </button>
+    </div>
+    <p id="app-message" class="message" role="status"></p>
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-message" class="empty-message">
+      Заданий пока нет. Добавь первое!
+    </p>
+  </section>
+</main>
+
+<script src="storage.js"></script>
+<script src="examples.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
