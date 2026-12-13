@@ -1,3 +1,5 @@
+https://l9i9z9.github.io/full_stack/study-tracker/
+
 Учебный план
 
 Трекер учебных заданий на HTML, CSS и JavaScript.
